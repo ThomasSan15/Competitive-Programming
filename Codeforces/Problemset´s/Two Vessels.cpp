@@ -51,7 +51,7 @@ void solve(){
     int a,b,c; cin >> a >> b >> c;
    
     if(a != b){
-        cout << ceil((max(a,b) - ((a+b) / 2)) / (c *1.0)) << endl;
+         cout << (abs(a-b) + 2*c - 1) / (2*c) << endl;
     }else{
         cout << 0 << endl;
     }
