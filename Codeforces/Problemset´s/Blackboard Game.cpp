@@ -49,8 +49,11 @@ typedef vector<set<ll>> vst;
 
 void solve(){
     int n; cin >> n;
-    
-    cout << (n % 2 == 0 && n >= 4 ? "Bob" : "Alice") << endl;
+    vv aux(4);
+    for(int i = 0; i < n; i++){
+        aux[i % 4]++;
+    }
+    cout << (aux[0] == aux[3] && aux[1] == aux[2] ? "Bob" : "Alice") << endl;
 }
 
 int main() {
